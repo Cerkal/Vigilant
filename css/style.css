@@ -4,9 +4,9 @@
 
 /* --- CSS Variables (easy to customize) --- */
 :root {
-  --color-primary: #5A7678;          /* Teal - green-blue blend matching logo */
+  --color-primary: #5B7FA0;          /* Steel Blue - matching logo icon */
   --color-primary-dark: #2B2B2B;     /* Deep Charcoal - consultancy backbone */
-  --color-primary-light: #6A8A90;    /* Sage Teal - light green-blue blend */
+  --color-primary-light: #7A9AB8;    /* Light Steel Blue - lighter logo shade */
   --color-accent: #A46A3F;           /* Copper - premium grounded accent */
   --color-accent-light: #B8804F;     /* Light Copper - hover states */
   --color-dark: #2B2B2B;             /* Charcoal - headers, text */
@@ -171,13 +171,13 @@ h6 {
   transform: translateY(-2px);
 }
 
-.btn-green {
+.btn-blue {
   background-color: var(--color-primary);
   color: var(--color-white);
   border-color: var(--color-primary);
 }
 
-.btn-green:hover {
+.btn-blue:hover {
   background-color: var(--color-primary-dark);
   border-color: var(--color-primary-dark);
   transform: translateY(-2px);
@@ -307,9 +307,9 @@ h6 {
   width: 100%;
   height: 100%;
   background:
-    radial-gradient(ellipse at 20% 50%, rgba(106, 138, 144, 0.25) 0%, transparent 60%),
+    radial-gradient(ellipse at 20% 50%, rgba(91, 127, 160, 0.25) 0%, transparent 60%),
     radial-gradient(ellipse at 80% 20%, rgba(164, 106, 63, 0.15) 0%, transparent 50%),
-    radial-gradient(ellipse at 60% 80%, rgba(90, 118, 120, 0.3) 0%, transparent 60%);
+    radial-gradient(ellipse at 60% 80%, rgba(91, 127, 160, 0.3) 0%, transparent 60%);
   z-index: 1;
 }
 
@@ -450,7 +450,7 @@ h6 {
 }
 
 .feature-item:hover {
-  background: rgba(90, 118, 120, 0.08);
+  background: rgba(91, 127, 160, 0.08);
 }
 
 .feature-check {
@@ -678,9 +678,9 @@ h6 {
 
 .form-status.success {
   display: block;
-  background: #e2e8e2;
-  color: #3d4a3d;
-  border: 1px solid #c8d0c8;
+  background: #e2e8f0;
+  color: #3d4a5c;
+  border: 1px solid #c0c8d8;
 }
 
 .form-status.error {
