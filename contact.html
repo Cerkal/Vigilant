@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Vigilant Horticultural Group</title>
+  <meta name="description" content="Schedule your freeze damage landscape assessment. Contact Vigilant Horticultural Group for expert evaluations on the Treasure Coast.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- =============================================
+       EmailJS - Free email sending service
+       SETUP INSTRUCTIONS:
+       1. Go to https://www.emailjs.com/ and create a free account
+       2. Add an email service (Gmail, Outlook, etc.)
+       3. Create an email template with variables:
+          {{from_name}}, {{from_email}}, {{phone}}, {{service_type}}, {{message}}
+       4. Replace the 3 values below with your own:
+          - YOUR_PUBLIC_KEY  -> Found in EmailJS dashboard > Account > API Keys
+          - YOUR_SERVICE_ID  -> Found in EmailJS dashboard > Email Services
+          - YOUR_TEMPLATE_ID -> Found in EmailJS dashboard > Email Templates
+       ============================================= -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script>
+    (function () {
+      // *** CHANGE THIS: Replace with your EmailJS public key ***
+      emailjs.init("87dO2-2ALnV6QbO5j");
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- ==========================================
+       NAVIGATION
+       ========================================== -->
+  <nav class="navbar scrolled">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <img src="images/logo.jpg" alt="Vigilant Horticultural Group" class="brand-logo" style="border-radius: 50%; max-width: 50px;">
+        Vigilant Horticultural Group
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="contact.html" class="btn btn-primary">Get Assessment</a>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+
+  <!-- ==========================================
+       PAGE HEADER
+       ========================================== -->
+  <header class="page-header">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <!-- EDITABLE: Page header subtitle -->
+      <p>Schedule your freeze damage assessment or ask us a question.</p>
+    </div>
+  </header>
+
+
+  <!-- ==========================================
+       CONTACT SECTION
+       ========================================== -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-wrapper">
+
+        <!-- Left Column: Contact Info -->
+        <div class="contact-info fade-in">
+          <h3>Get In Touch</h3>
+
+          <!-- EDITABLE: Contact info paragraph -->
+          <p>
+            Ready to protect your landscape investment? Reach out to schedule a
+            professional freeze damage assessment. We serve the entire Treasure
+            Coast and surrounding areas.
+          </p>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon"><img src="images/icons/phone.svg" alt="Phone icon"></div>
+            <div class="contact-detail-text">
+              <strong>Phone</strong>
+              <!-- EDITABLE: Phone number -->
+              <span>(772) 555-0123</span>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon"><img src="images/icons/email.svg" alt="Email icon"></div>
+            <div class="contact-detail-text">
+              <strong>Email</strong>
+              <!-- EDITABLE: Email address -->
+              <span>info@vigilanthortgroup.com</span>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon"><img src="images/icons/pin.svg" alt="Location icon"></div>
+            <div class="contact-detail-text">
+              <strong>Service Area</strong>
+              <!-- EDITABLE: Service area -->
+              <span>Florida's Treasure Coast</span>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon"><img src="images/icons/clock.svg" alt="Clock icon"></div>
+            <div class="contact-detail-text">
+              <strong>Hours</strong>
+              <!-- EDITABLE: Business hours -->
+              <span>Mon&ndash;Fri: 8:00 AM &ndash; 5:00 PM</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Contact Form -->
+        <div class="contact-form fade-in">
+          <h3>Send Us a Message</h3>
+
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="from_name">Your Name</label>
+              <input type="text" id="from_name" name="from_name" required placeholder="John Smith">
+            </div>
+
+            <div class="form-group">
+              <label for="from_email">Your Email</label>
+              <input type="email" id="from_email" name="from_email" required placeholder="john@example.com">
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="(772) 555-0000">
+            </div>
+
+            <div class="form-group">
+              <label for="service_type">Service Needed</label>
+              <select id="service_type" name="service_type">
+                <option value="Freeze Damage Assessment">Freeze Damage Assessment</option>
+                <option value="Horticultural Home-Watch">Horticultural Home-Watch (Snowbird)</option>
+                <option value="Plant Health Diagnostics">Plant Health Diagnostics</option>
+                <option value="Landscape Design Consultation">Landscape Design Consultation</option>
+                <option value="Irrigation Observation">Irrigation Observation &amp; Reporting</option>
+                <option value="Seasonal Care Plan">Seasonal Care Plan</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required placeholder="Tell us about your property and how we can help..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-green" id="submit-btn" style="width: 100%;">
+              Send Message
+            </button>
+
+            <!-- Status messages shown after form submission -->
+            <div id="form-success" class="form-status success" style="display:none;">
+              Thank you! Your message has been sent. We'll get back to you shortly.
+            </div>
+            <div id="form-error" class="form-status error" style="display:none;">
+              Something went wrong. Please try again or contact us directly by phone.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       CALL TO ACTION
+       ========================================== -->
+  <section class="cta-section">
+    <div class="container fade-in">
+      <!-- EDITABLE: CTA text -->
+      <h2>Don't Wait &mdash; Freeze Damage Worsens Over Time</h2>
+      <p>The sooner we assess your property, the better your options for recovery.</p>
+      <p class="tagline">Serving the entire Treasure Coast.</p>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h6 class="footer-brand"><img src="images/logo.jpg" alt="Vigilant Horticultural Group" class="brand-logo" style="display:inline-block;vertical-align:middle;margin-right:8px;border-radius:50%;max-width:50px;"> Vigilant Horticultural Group</h6>
+          <p class="footer-desc">
+            Science&#8209;based landscape assessments and horticultural oversight for Florida homeowners, snowbirds, HOAs, and property managers.
+          </p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Privacy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">Freeze Damage Assessment</a></li>
+            <li><a href="services.html">Plant Health Diagnostics</a></li>
+            <li><a href="services.html">Landscape Recovery Planning</a></li>
+            <li><a href="services.html">Seasonal Evaluations</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Vigilant Horticultural Group</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript -->
+  <script src="js/main.js"></script>
+
+  <!-- =============================================
+       Contact Form Handler (EmailJS)
+       ============================================= -->
+  <script>
+    document.getElementById('contact-form').addEventListener('submit', function (event) {
+      event.preventDefault();
+
+      var btn = document.getElementById('submit-btn');
+      var successMsg = document.getElementById('form-success');
+      var errorMsg = document.getElementById('form-error');
+
+      // Hide previous status messages
+      successMsg.style.display = 'none';
+      errorMsg.style.display = 'none';
+
+      // Show loading state
+      btn.textContent = 'Sending...';
+      btn.disabled = true;
+
+      // *** CHANGE THESE: Replace with your EmailJS service ID and template ID ***
+      var serviceID = 'service_5n5zvtr';
+      var templateID = 'template_mub8k8b';
+
+      emailjs.sendForm(serviceID, templateID, this)
+        .then(function () {
+          successMsg.style.display = 'block';
+          btn.textContent = 'Message Sent!';
+          document.getElementById('contact-form').reset();
+          setTimeout(function () {
+            btn.textContent = 'Send Message';
+            btn.disabled = false;
+          }, 3000);
+        }, function (error) {
+          console.error('EmailJS Error:', error);
+          errorMsg.style.display = 'block';
+          btn.textContent = 'Send Message';
+          btn.disabled = false;
+        });
+    });
+  </script>
+
+</body>
+</html>
