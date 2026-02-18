@@ -796,6 +796,128 @@ h6 {
   transform: translateY(0);
 }
 
+/* --- Weather Alert Banner --- */
+.weather-alert {
+  padding: 40px 0;
+  border-bottom: 1px solid var(--color-light-gray);
+}
+
+.weather-alert:last-child {
+  border-bottom: none;
+}
+
+.weather-alert--freeze {
+  background: linear-gradient(135deg, #eef3f8, #dce8f2);
+  border-left: 5px solid var(--color-primary);
+}
+
+.weather-alert--wind {
+  background: linear-gradient(135deg, #f0ede8, #e8e3da);
+  border-left: 5px solid var(--color-accent);
+}
+
+.weather-alert--heavyRain {
+  background: linear-gradient(135deg, #eaf0f5, #d8e4ee);
+  border-left: 5px solid var(--color-primary);
+}
+
+.weather-alert--heat {
+  background: linear-gradient(135deg, #f5ede5, #ede0d2);
+  border-left: 5px solid var(--color-danger);
+}
+
+.weather-alert--humidity {
+  background: linear-gradient(135deg, #eef0e8, #e2e8d8);
+  border-left: 5px solid #7a8a5a;
+}
+
+.weather-alert__inner {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.weather-alert__icon {
+  font-size: 3rem;
+  flex-shrink: 0;
+  line-height: 1;
+  padding-top: 4px;
+}
+
+.weather-alert__content {
+  flex: 1;
+}
+
+.weather-alert__badge {
+  display: inline-block;
+  background: rgba(43, 43, 43, 0.08);
+  border: 1px solid rgba(43, 43, 43, 0.15);
+  color: var(--color-dark);
+  padding: 4px 14px;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  margin-bottom: 10px;
+}
+
+.weather-alert__title {
+  font-size: clamp(1.25rem, 2.5vw, 1.5rem);
+  font-weight: 700;
+  color: var(--color-primary-dark);
+  margin-bottom: 8px;
+}
+
+.weather-alert__desc {
+  color: var(--color-gray);
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 8px;
+  max-width: 650px;
+}
+
+.weather-alert__service {
+  color: var(--color-primary-dark);
+  font-size: 0.9rem;
+  margin-bottom: 0;
+}
+
+.weather-alert__service strong {
+  color: var(--color-accent);
+}
+
+.weather-alert__action {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+}
+
+.weather-alert__action .btn {
+  white-space: nowrap;
+  font-size: 0.9rem;
+  padding: 14px 28px;
+}
+
+@media (max-width: 768px) {
+  .weather-alert__inner {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .weather-alert__action {
+    width: 100%;
+  }
+
+  .weather-alert__action .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .weather-alert {
+    padding: 25px 0;
+  }
+}
+
 /* --- Responsive --- */
 @media (max-width: 992px) {
   .contact-wrapper {
